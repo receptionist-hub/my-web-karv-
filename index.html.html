@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KARV – Ski & Snowboarding Experience</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Tajawal:wght@300;400;700;800&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── VIDEO BACKGROUND ── -->
+<div class="video-wrap">
+  <video autoplay muted loop playsinline>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+</div>
+
+<!-- ── DOTS LAYER ── -->
+<div class="dots-layer"></div>
+
+<!-- ── TOAST ── -->
+<div class="toast" id="toast">✅ <span id="tmsg"></span></div>
+
+<!-- ── LANGUAGE TOGGLE ── -->
+<div class="lang-toggle">
+  <button onclick="setLang('ar')" id="btn-ar" class="active">عربي</button>
+  <button onclick="setLang('en')" id="btn-en">EN</button>
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO SECTION
+══════════════════════════════════════ -->
+<div class="page">
+<section class="hero">
+
+  <!-- LOGO -->
+  <div class="logo-wrap">
+    <div class="logo-icon">
+      <span></span>
+      <span></span>
+    </div>
+    <span class="logo-text">KARV</span>
+  </div>
+
+  <!-- BADGE -->
+  <div class="badge" data-ar="تجربة التزلج والسنوبورد" data-en="SKI &amp; SNOWBOARDING EXPERIENCE">
+    🎿 SKI &amp; SNOWBOARDING EXPERIENCE.
+  </div>
+
+  <!-- HEADLINE -->
+  <h1 class="headline" data-ar="انطلق نحو التميز" data-en="Ride Into Excellence">
+    Ride Into Excellence
+  </h1>
+
+  <!-- SUBTEXT -->
+  <p class="subtext"
+     data-ar="تجربة تزلج لا تُنسى مع أفضل مدربي التزلج والسنوبورد"
+     data-en="An unforgettable skiing experience with the best ski &amp; snowboard coaches">
+    An unforgettable skiing experience with the best ski &amp; snowboard coaches.
+  </p>
+
+  <!-- BUTTONS -->
+  <div class="btn-row">
+
+    <!-- 1. BOOKING -->
+    <a href="https://karv-ski.ski-planner.com/auth/sign-in" target="_blank" class="btn-primary">
+      <span class="btn-icon">🎿</span>
+      <span data-ar="احجز جلستك القادمة" data-en="BOOK YOUR NEXT SESSION">BOOK YOUR NEXT SESSION</span>
+    </a>
+
+    <!-- 2. TRAINER RATING -->
+    <a href="https://qr1.be/JTDHWE" target="_blank" class="btn-secondary">
+      <span class="btn-icon">👥</span>
+      <span data-ar="تقييم المدرب" data-en="Trainers">Trainer Evaluation</span>
+    </a>
+
+    <!-- 3. GOOGLE MAPS -->
+    <a href="https://maps.app.goo.gl/DihyAcfxgB6jDZLn9?g_st=ic" target="_blank" class="btn-secondary">
+      <span class="btn-icon">📍</span>
+      <span data-ar="قيمنا على قوقل" data-en="Location">Rate us on Google Maps</span>
+    </a>
+
+  </div>
+
+  <!-- EXPLORE -->
+  <div class="explore-wrap">
+    <span class="explore-label">EXPLORE</span>
+    <div class="arrow-down"></div>
+  </div>
+
+</section>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
